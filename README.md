@@ -1,2 +1,0 @@
-# nsb
-NewSpark Support Bot

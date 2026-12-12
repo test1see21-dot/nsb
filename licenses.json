@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "_readme": "Edited from manager/. Checked by the widget in the visitor browser (best-effort licensing).",
+ "updated": "2026-12-12T12:45:10.494Z",
+ "clients": {
+  "demo": {
+   "name": "فروشگاه نمونه (دمو)",
+   "active": true,
+   "plan": "permanent",
+   "expires": "2027-12-01",
+   "domains": [
+    "test1see21-dot.github.io",
+    "localhost",
+    "127.0.0.1"
+   ],
+   "repo": "nsb-demo",
+   "created": "2026-12-12T12:45:10.494Z",
+   "updated": "2026-12-12T12:45:10.494Z"
+  }
+ }
+}
